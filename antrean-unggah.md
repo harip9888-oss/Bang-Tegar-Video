@@ -10,7 +10,7 @@ lalu mengubahnya jadi `terunggah` beserta ID video. Baris tanpa persetujuan tida
 | 6 | bang-tegar-ep6-berani.mp4 | ad72de55e609c0d6f76dbaab7f1772a81ad199153bce6a4a8bba563991768ca8 | Pura-Pura Berani Masuk Ruangan Gelap 😭 #shorts | 2026-12-09 18:00 | terunggah | CbK5H07tz_A |
 | 7 | bang-tegar-ep7-jarum.mp4 | d051a55e10f035d0d52d20a0c6b6b01d5576babcde90b951f46193b7dfe45354 | Pura-Pura Tidak Takut Jarum Suntik 😭 #shorts | 2026-12-11 18:00 | terunggah | gIyWTpY4yMM |
 | 8 | bang-tegar-ep8-gitar.mp4 | 621a77a2ffa64f6703211730d757a046559b01005c4525bdcb03fcf85b8d5483 | Pura-Pura Jago Gitar Sampai Radionya Dimatikan 😭 #shorts | 2026-12-13 18:00 | terunggah | yTIoAFPYdWQ |
-| 9 | bang-tegar-ep9-ikhlas.mp4 | 8fe626a13d16c98a2ad6614af2b22047809585083963f47ba2cd68f40f0ea5fe | Bilang Ikhlas, Padahal Motornya Baru Lunas 😭 #shorts | 2026-12-16 18:00 | disetujui | - |
+| 9 | bang-tegar-ep9-ikhlas.mp4 | 8fe626a13d16c98a2ad6614af2b22047809585083963f47ba2cd68f40f0ea5fe | Bilang Ikhlas, Padahal Motornya Baru Lunas 😭 #shorts | 2026-12-16 18:00 | terunggah | Eqc6sCWHit4 |
 
 Catatan ep9 (disetujui pemilik 15 Des 2026, "Tayangkan"; episode 10 dan 11 juga sudah disetujui naskahnya):
 - Deskripsi: "Mas Joko tidak sengaja menggores motor baru Tegar. Tegar bilang ikhlas, lalu menangis di balik pagar.\n\nEpisode 9 dari seri Tutorial Jadi Laki-Laki: bilang ikhlas itu gampang, melihat cat motor tergores itu yang susah.\n\nSuara dibuat dengan AI (Supertonic 3).\n\n#shorts #komediindonesia #animasi #bangtegar"
