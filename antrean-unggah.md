@@ -11,7 +11,7 @@ lalu mengubahnya jadi `terunggah` beserta ID video. Baris tanpa persetujuan tida
 | 7 | bang-tegar-ep7-jarum.mp4 | d051a55e10f035d0d52d20a0c6b6b01d5576babcde90b951f46193b7dfe45354 | Pura-Pura Tidak Takut Jarum Suntik 😭 #shorts | 2026-12-11 18:00 | terunggah | gIyWTpY4yMM |
 | 8 | bang-tegar-ep8-gitar.mp4 | 621a77a2ffa64f6703211730d757a046559b01005c4525bdcb03fcf85b8d5483 | Pura-Pura Jago Gitar Sampai Radionya Dimatikan 😭 #shorts | 2026-12-13 18:00 | terunggah | yTIoAFPYdWQ |
 | 9 | bang-tegar-ep9-ikhlas.mp4 | 8fe626a13d16c98a2ad6614af2b22047809585083963f47ba2cd68f40f0ea5fe | Bilang Ikhlas, Padahal Motornya Baru Lunas 😭 #shorts | 2026-12-16 18:00 | terunggah | Eqc6sCWHit4 |
-| 10 | bang-tegar-ep10-oke.mp4 | c52373ddb57004867703fe6e2419597ff054a876ce2f0d006947fa6bbe64c4f4 | Pura-Pura Tidak Baper Dibalas "Oke" Doang 😭 #shorts | 2026-12-18 18:00 | disetujui | - |
+| 10 | bang-tegar-ep10-oke.mp4 | c52373ddb57004867703fe6e2419597ff054a876ce2f0d006947fa6bbe64c4f4 | Pura-Pura Tidak Baper Dibalas "Oke" Doang 😭 #shorts | 2026-12-18 18:00 | terunggah | j3tV7AahqXQ |
 | 11 | bang-tegar-ep11-emak.mp4 | c04419aecdcec605bab1aa8f699fb04ffaf8c96fb6a10cd2faaa99cc3cd9b067 | Emak Bilang Tidak Khawatir, Tapi 14 Kali Telepon 😭 #shorts | 2026-12-20 18:00 | disetujui | - |
 
 Catatan ep9 (disetujui pemilik 15 Des 2026, "Tayangkan"; episode 10 dan 11 juga sudah disetujui naskahnya):
