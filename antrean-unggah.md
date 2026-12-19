@@ -13,7 +13,7 @@ lalu mengubahnya jadi `terunggah` beserta ID video. Baris tanpa persetujuan tida
 | 9 | bang-tegar-ep9-ikhlas.mp4 | 8fe626a13d16c98a2ad6614af2b22047809585083963f47ba2cd68f40f0ea5fe | Bilang Ikhlas, Padahal Motornya Baru Lunas 😭 #shorts | 2026-12-16 18:00 | terunggah | Eqc6sCWHit4 |
 | 10 | bang-tegar-ep10-oke.mp4 | c52373ddb57004867703fe6e2419597ff054a876ce2f0d006947fa6bbe64c4f4 | Pura-Pura Tidak Baper Dibalas "Oke" Doang 😭 #shorts | 2026-12-18 18:00 | terunggah | j3tV7AahqXQ |
 | 11 | bang-tegar-ep11-emak.mp4 | c04419aecdcec605bab1aa8f699fb04ffaf8c96fb6a10cd2faaa99cc3cd9b067 | Emak Bilang Tidak Khawatir, Tapi 14 Kali Telepon 😭 #shorts | 2026-12-20 18:00 | terunggah | HOFyG_nxSHw |
-| 12 | bang-tegar-ep12-jujur.mp4 | e9a7ff3be07f3438073583ba7af859a1faa72770b9e8ef665bc2f1a5f39ecc50 | Pura-Pura Kuat Itu Capek, Bang 🥲 #shorts | 2026-12-21 18:00 | disetujui | |
+| 12 | bang-tegar-ep12-jujur.mp4 | e9a7ff3be07f3438073583ba7af859a1faa72770b9e8ef665bc2f1a5f39ecc50 | Pura-Pura Kuat Itu Capek, Bang 🥲 #shorts | 2026-12-21 18:00 | terunggah | LeS99Vzk19o |
 
 Catatan ep9 (disetujui pemilik 15 Des 2026, "Tayangkan"; episode 10 dan 11 juga sudah disetujui naskahnya):
 - Deskripsi: "Mas Joko tidak sengaja menggores motor baru Tegar. Tegar bilang ikhlas, lalu menangis di balik pagar.\n\nEpisode 9 dari seri Tutorial Jadi Laki-Laki: bilang ikhlas itu gampang, melihat cat motor tergores itu yang susah.\n\nSuara dibuat dengan AI (Supertonic 3).\n\n#shorts #komediindonesia #animasi #bangtegar"
