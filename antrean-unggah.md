@@ -18,6 +18,7 @@ lalu mengubahnya jadi `terunggah` beserta ID video. Baris tanpa persetujuan tida
 | M2-2 | bang-tegar-m2-ep2-naik-jabatan.mp4 | b947b55504df6d35e2de93fca819407bb242f50945400cb68b1f378cf613e971 | Baru Sehari Kerja, Langsung Naik Jabatan 😭 #shorts | 2026-12-27 18:00 | terunggah | 409wGSiH0K0 |
 | M2-3 | bang-tegar-m2-ep3-numpang-lewat.mp4 | e34a8420f429a56a5755051fec989c90dba045aa1cc368ba32b11163f48df98f | Gaji Pertama Cuma Numpang Lewat 😭 #shorts | 2026-12-30 18:00 | terunggah | QY28Y6KEBG0 |
 | M2-4 | bang-tegar-m2-ep4-resolusi.mp4 | c43b37beeb55c13d2216b48d1f9bebcc5c8d96b6cc81032cbb0344b2af34f32b | Baru Sehari Tahun Baru, Resolusi Sudah Direvisi 😭 #shorts | 2027-01-01 18:00 | disetujui | - |
+| M2-5 | bang-tegar-m2-ep5-jiwa.mp4 | 824f540f95d4fc2500b3a393bade0ae0f4758eb55a5523c62c084dd7da53c77c | Masuk Kerja Setelah Libur: Badan Datang, Jiwa Ketinggalan 😭 #shorts | 2027-01-04 18:00 | disetujui | - |
 
 Catatan ep9 (disetujui pemilik 15 Des 2026, "Tayangkan"; episode 10 dan 11 juga sudah disetujui naskahnya):
 - Deskripsi: "Mas Joko tidak sengaja menggores motor baru Tegar. Tegar bilang ikhlas, lalu menangis di balik pagar.\n\nEpisode 9 dari seri Tutorial Jadi Laki-Laki: bilang ikhlas itu gampang, melihat cat motor tergores itu yang susah.\n\nSuara dibuat dengan AI (Supertonic 3).\n\n#shorts #komediindonesia #animasi #bangtegar"
@@ -61,3 +62,10 @@ Catatan musim 2 ep4 (disetujui pemilik 29 Des 2026, "Tayangkan"; suara Supertoni
 - Tags: bang tegar, komedi indonesia, animasi shorts, resolusi tahun baru, tahun baru 2027, bangun pagi, emak
 - category_id 23, made_for_kids false, private + publish_at 2027-01-01T18:00:00+07:00.
 - Komentar sematan (dipasang pemilik di Studio setelah tayang): "Resolusi kamu bertahan sehari (A) atau seminggu (B)? Yang sudah direvisi sebelum jam 12 siang, absen 😭"
+
+Catatan musim 2 ep5 (disetujui pemilik 29 Des 2026, "Tayangkan"; suara Supertonic 3):
+- Deskripsi: "Hari pertama masuk setelah libur, Tegar duduk rapi di kantor. Yang datang cuma badannya. Jiwanya masih di kasur, dan Mbak Rani harus menjemput.\n\nKamu masuk kerja bawa badan (A) atau bawa jiwa (B)? Tulis di komentar.\n\nSuara dibuat dengan AI (Supertonic 3).\n\n#shorts #komediindonesia #animasi #bangtegar"
+- Tags: bang tegar, komedi indonesia, animasi shorts, masuk kerja setelah libur, senin, karyawan baru, mbak rani
+- category_id 23, made_for_kids false, private + publish_at 2027-01-04T18:00:00+07:00.
+- Komentar sematan (dipasang pemilik di Studio setelah tayang): "Kamu masuk kerja bawa badan (A) atau bawa jiwa (B)? Yang jiwanya masih di kasur, absen 😭"
+- Kendala unggah: batas Windsor 1 unggahan per minggu (reset Senin 4 Jan 2027 15.00 WIB); ep4 (M2-4) juga menunggu. Jika jadwal di tabel sudah lewat atau bentrok saat diunggah, pakai slot kosong berikutnya (Senin, Rabu, Jumat, Minggu) dan laporkan.
