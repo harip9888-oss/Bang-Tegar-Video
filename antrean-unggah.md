@@ -16,6 +16,7 @@ lalu mengubahnya jadi `terunggah` beserta ID video. Baris tanpa persetujuan tida
 | 12 | bang-tegar-ep12-jujur.mp4 | e9a7ff3be07f3438073583ba7af859a1faa72770b9e8ef665bc2f1a5f39ecc50 | Pura-Pura Kuat Itu Capek, Bang 🥲 #shorts | 2026-12-21 18:00 | terunggah | LeS99Vzk19o |
 | M2-1 | bang-tegar-m2-ep1-sandal.mp4 | 27991dc9616171b9a93448e221e38921e9171d0d4a4e06e571b7cd875508f774 | Hari Pertama Kerja, Kok Pakai Sandal? 😭 #shorts | 2026-12-25 18:00 | terunggah | slgtq_z5AXk |
 | M2-2 | bang-tegar-m2-ep2-naik-jabatan.mp4 | b947b55504df6d35e2de93fca819407bb242f50945400cb68b1f378cf613e971 | Baru Sehari Kerja, Langsung Naik Jabatan 😭 #shorts | 2026-12-27 18:00 | terunggah | 409wGSiH0K0 |
+| M2-3 | bang-tegar-m2-ep3-numpang-lewat.mp4 | e34a8420f429a56a5755051fec989c90dba045aa1cc368ba32b11163f48df98f | Gaji Pertama Cuma Numpang Lewat 😭 #shorts | 2026-12-30 18:00 | disetujui |  |
 
 Catatan ep9 (disetujui pemilik 15 Des 2026, "Tayangkan"; episode 10 dan 11 juga sudah disetujui naskahnya):
 - Deskripsi: "Mas Joko tidak sengaja menggores motor baru Tegar. Tegar bilang ikhlas, lalu menangis di balik pagar.\n\nEpisode 9 dari seri Tutorial Jadi Laki-Laki: bilang ikhlas itu gampang, melihat cat motor tergores itu yang susah.\n\nSuara dibuat dengan AI (Supertonic 3).\n\n#shorts #komediindonesia #animasi #bangtegar"
@@ -48,3 +49,8 @@ Catatan musim 2 ep2 (disetujui pemilik 27 Des 2026, "tayangkan"; suara Supertoni
 - Deskripsi: "Hari pertama kerja, Tegar langsung naik jabatan. Tugasnya: mencari sepatu Bos dalam sepuluh menit.\n\nPaling sering kamu cari di rumah: kunci (A) atau HP (B)? Tulis di komentar.\n\nSuara dibuat dengan AI (Supertonic 3).\n\n#shorts #komediindonesia #animasi #bangtegar"
 - Tags: bang tegar, komedi indonesia, animasi shorts, karyawan baru, naik jabatan, bos, jumat santai
 - category_id 23, made_for_kids false, private + publish_at 2026-12-27T18:00:00+07:00.
+
+Catatan musim 2 ep3 (disetujui pemilik 29 Des 2026, "Boleh" atas pertanyaan izin unggah dan jadwal; suara Supertonic 3):
+- Deskripsi: "Gaji pertama masuk, Tegar merasa kaya. Lalu orang sekantor datang, disusul semua tagihannya.\n\nGaji pertama kamu habis buat traktiran (A) atau Emak (B)? Tulis di komentar.\n\nSuara dibuat dengan AI (Supertonic 3).\n\n#shorts #komediindonesia #animasi #bangtegar"
+- Tags: bang tegar, komedi indonesia, animasi shorts, gaji pertama, gajian, karyawan baru, emak
+- category_id 23, made_for_kids false, private + publish_at 2026-12-30T18:00:00+07:00.
