@@ -17,7 +17,7 @@ lalu mengubahnya jadi `terunggah` beserta ID video. Baris tanpa persetujuan tida
 | M2-1 | bang-tegar-m2-ep1-sandal.mp4 | 27991dc9616171b9a93448e221e38921e9171d0d4a4e06e571b7cd875508f774 | Hari Pertama Kerja, Kok Pakai Sandal? 😭 #shorts | 2026-12-25 18:00 | terunggah | slgtq_z5AXk |
 | M2-2 | bang-tegar-m2-ep2-naik-jabatan.mp4 | b947b55504df6d35e2de93fca819407bb242f50945400cb68b1f378cf613e971 | Baru Sehari Kerja, Langsung Naik Jabatan 😭 #shorts | 2026-12-27 18:00 | terunggah | 409wGSiH0K0 |
 | M2-3 | bang-tegar-m2-ep3-numpang-lewat.mp4 | e34a8420f429a56a5755051fec989c90dba045aa1cc368ba32b11163f48df98f | Gaji Pertama Cuma Numpang Lewat 😭 #shorts | 2026-12-30 18:00 | terunggah | QY28Y6KEBG0 |
-| M2-4 | bang-tegar-m2-ep4-resolusi.mp4 | c935d60847e50eaab46262d79d098f80fccb0139770b8290d0b9c1875e94dbb4 | Baru Sehari Tahun Baru, Resolusi Sudah Direvisi 😭 #shorts | 2027-01-01 18:00 | disetujui | - |
+| M2-4 | bang-tegar-m2-ep4-resolusi.mp4 | c43b37beeb55c13d2216b48d1f9bebcc5c8d96b6cc81032cbb0344b2af34f32b | Baru Sehari Tahun Baru, Resolusi Sudah Direvisi 😭 #shorts | 2027-01-01 18:00 | disetujui | - |
 
 Catatan ep9 (disetujui pemilik 15 Des 2026, "Tayangkan"; episode 10 dan 11 juga sudah disetujui naskahnya):
 - Deskripsi: "Mas Joko tidak sengaja menggores motor baru Tegar. Tegar bilang ikhlas, lalu menangis di balik pagar.\n\nEpisode 9 dari seri Tutorial Jadi Laki-Laki: bilang ikhlas itu gampang, melihat cat motor tergores itu yang susah.\n\nSuara dibuat dengan AI (Supertonic 3).\n\n#shorts #komediindonesia #animasi #bangtegar"
@@ -56,7 +56,7 @@ Catatan musim 2 ep3 (disetujui pemilik 29 Des 2026, "Boleh" atas pertanyaan izin
 - Tags: bang tegar, komedi indonesia, animasi shorts, gaji pertama, gajian, karyawan baru, emak
 - category_id 23, made_for_kids false, private + publish_at 2026-12-30T18:00:00+07:00.
 
-Catatan musim 2 ep4 (disetujui pemilik 29 Des 2026, "Tayangkan"; suara Supertonic 3). BERKAS MP4 BELUM ADA di branch episode: unggah file asli (sha256 di tabel) ke branch ini, jangan unggah hasil bangun ulang yang sha256-nya berbeda.
+Catatan musim 2 ep4 (disetujui pemilik 29 Des 2026, "Tayangkan"; suara Supertonic 3). Berkas asli terhapus tidak sengaja; pemilik menyetujui pemakaian versi bangun ulang (29 Des 2026), sha256 di tabel adalah milik versi ini.
 - Deskripsi: "Jam 00.00 Tegar bersumpah mau berubah. Jam 10.15 resolusinya mulai direvisi. Untung resolusi Emak cuma satu.\n\nResolusi kamu bertahan sehari (A) atau seminggu (B)? Tulis di komentar.\n\nSuara dibuat dengan AI (Supertonic 3).\n\n#shorts #komediindonesia #animasi #bangtegar"
 - Tags: bang tegar, komedi indonesia, animasi shorts, resolusi tahun baru, tahun baru 2027, bangun pagi, emak
 - category_id 23, made_for_kids false, private + publish_at 2027-01-01T18:00:00+07:00.
